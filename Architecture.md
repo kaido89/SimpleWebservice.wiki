@@ -1,0 +1,1 @@
+![Architecture](https://github.com/kaido89/SimpleWebservice/blob/master/Images/Arquitecture.JPG)
